@@ -2,8 +2,8 @@
 // Created by fnlg on 12.05.2024.
 //
 
-#ifndef FTCROBOTCONTROLLER_EXAMPLE_H
-#define FTCROBOTCONTROLLER_EXAMPLE_H
+#ifndef FTCROBOTCONTROLLER_MAIN_H
+#define FTCROBOTCONTROLLER_MAIN_H
 
 #include <jni.h>
 #include "sdk.hpp"
@@ -15,4 +15,4 @@
 
 extern "C" void Example();
 
-#endif // FTCROBOTCONTROLLER_EXAMPLE_H
+#endif // FTCROBOTCONTROLLER_MAIN_H

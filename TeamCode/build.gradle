@@ -82,3 +82,9 @@ dependencies {
     implementation 'com.acmerobotics.dashboard:dashboard:0.4.15'
     implementation project(':FtcRobotController')
 }
+//
+//externalNativeBuild {
+//    cmake {
+//        path "src/main/cpp/CMakeLists.txt"
+//    }
+//}
